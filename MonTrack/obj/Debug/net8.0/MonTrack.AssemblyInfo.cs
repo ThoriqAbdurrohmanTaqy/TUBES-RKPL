@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MonTrack")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d0f88a0241194289a58a25b82e4c44e35a575315")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c706150f5a9191282bedcc1eca476ac80ac561d7")]
 [assembly: System.Reflection.AssemblyProductAttribute("MonTrack")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MonTrack")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
